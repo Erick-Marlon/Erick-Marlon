@@ -1,4 +1,4 @@
-# Hi, I'm Erick Marlon Pereira! 👋
+# Hi, I'm Erick Marlon! 👋
 
 🎓 I'm a **Veterinary Medicine student** at the **University of São Paulo (USP)**, Brazil, interested in research, animal health, and computational biology.
 
